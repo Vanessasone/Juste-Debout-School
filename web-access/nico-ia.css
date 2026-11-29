@@ -1,0 +1,9 @@
+#nico-ia-launcher{position:fixed;z-index:40;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));border:1px solid #ffd783;background:#ffd783;color:#181920;border-radius:24px;font-weight:800;padding:10px 17px}
+#nico-ia-panel{position:fixed;z-index:41;right:18px;bottom:calc(130px + env(safe-area-inset-bottom));width:min(390px,calc(100vw - 36px));max-height:min(590px,calc(100dvh - 155px));overflow:auto;box-sizing:border-box;background:#1a1e26;color:#f5f6fa;border:1px solid #555c6d;border-radius:14px;padding:14px;box-shadow:0 12px 40px #0009;font-size:14px}
+#nico-ia-panel[hidden]{display:none}
+#nico-ia-panel header{display:flex;justify-content:space-between;align-items:center}
+#nico-ia-panel textarea,#nico-ia-panel select,#nico-ia-panel input{box-sizing:border-box;width:100%;margin:4px 0 10px}
+#nico-ia-panel textarea,#nico-ia-panel select{background:#11151d;color:inherit;border:1px solid #677184;border-radius:7px;padding:8px}
+#nico-ia-panel .nico-chat{max-height:155px;overflow:auto;overflow-wrap:anywhere}
+#nico-ia-panel p{margin:9px 0}
+#nico-ia-panel button{min-height:38px}
